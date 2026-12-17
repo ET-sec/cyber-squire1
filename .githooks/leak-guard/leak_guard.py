@@ -97,7 +97,8 @@ def repo_name() -> str:
 
 
 def git(*args: str) -> str:
-    return subprocess.run(["git", *args], capture_output=True, text=True, check=True).stdout
+    # errors="replace": a binary file in the push (a font, an image) is read as text without stopping the scan
+    return subprocess.run(["git", *args], capture_output=True, text=True, errors="replace", check=True).stdout
 
 
 def pushed_commits(stdin_text: str) -> list[str]:
