@@ -368,7 +368,7 @@ def compute_contact() -> dict:
     return {
         "email": "etigoue@tigouetheory.com",
         "github": "ET-sec",
-        "portfolio_url": "https://et-sec.github.io/portfolio/",
+        "portfolio_url": "https://emmanueltigoue.com/",
         "linkedin": "https://www.linkedin.com/in/emmanuel-tigoue",
     }
 

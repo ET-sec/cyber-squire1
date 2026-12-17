@@ -1,6 +1,6 @@
 # CoreDirective Automation Engine
 
-[![Live Portfolio](https://img.shields.io/badge/Portfolio-Live-00FF41?style=flat-square)](https://et-sec.github.io/portfolio/)
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-Live-00FF41?style=flat-square)](https://emmanueltigoue.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-3dff8b.svg?style=flat-square)](LICENSE)
 [![CodeQL](https://github.com/ET-sec/cyber-squire1/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/ET-sec/cyber-squire1/actions/workflows/codeql.yml)
 [![Security Scan](https://github.com/ET-sec/cyber-squire1/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/ET-sec/cyber-squire1/actions/workflows/security.yml)
@@ -9,7 +9,7 @@
 
 **A multi-cloud security platform built, broken, and rebuilt in public: cloud IAM with zero standing credentials, ransomware-proof backups, nightly drift detection, and a compliance library that updates itself. Runs across two clouds on a single Ampere A1 instance, with a third generation of infrastructure code in the repo.**
 
-Built and operated by [Emmanuel Tigoue](https://et-sec.github.io/portfolio/) | AI Security Engineer | CISSP, SecurityX, CCNA, Security+ | BA Economics, Andrew Young School
+Built and operated by [Emmanuel Tigoue](https://emmanueltigoue.com/) | AI Security Engineer | CISSP, SecurityX, CCNA, Security+ | BA Economics, Andrew Young School
 
 ---
 
@@ -72,7 +72,7 @@ Deeper cuts, one click each:
 [data flows](docs/grc/diagrams/data_flow.png) ·
 [trust boundaries](docs/grc/diagrams/security_boundaries.png) ·
 [full architecture doc](docs/architecture/STACK_OVERVIEW.md) ·
-[the seven architecture views as code](docs/architecture/views/README.md), rendered clickable on the [live site](https://et-sec.github.io/portfolio/)
+[the seven architecture views as code](docs/architecture/views/README.md), rendered clickable on the [live site](https://emmanueltigoue.com/)
 
 ---
 
@@ -261,7 +261,7 @@ Generated from docs/REPO_MANIFEST.yaml. Do not hand edit inside the markers.
 
 ## Contact
 
-**Portfolio:** [et-sec.github.io/portfolio](https://et-sec.github.io/portfolio/)
+**Portfolio:** [emmanueltigoue.com](https://emmanueltigoue.com/)
 **LinkedIn:** [linkedin.com/in/emmanuel-tigoue](https://www.linkedin.com/in/emmanuel-tigoue)
 **GitHub:** [github.com/ET-sec](https://github.com/ET-sec)
 
